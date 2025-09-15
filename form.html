@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en-IE">
+
+<head>
+    <title>Virtual Pets</title>
+    <meta charset="utf-8">
+    <link rel="stylesheet" href="stylesheet.css">
+    <link href="images/icon.png" rel="icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,100&family=Poppins:wght@100;200&display=swap" rel="stylesheet">
+</head>
+
+<header>
+    <img src="images/MySingingMonsters_Logo.png" alt="My Singing Monsters Logo">
+    <h1>Virtual Pets!</h1>
+</header>
+<nav>
+    <a href="home.html">Home</a>
+    <a href="adopt.html">Singing monsters!</a>
+    <a href="form.html">Form for apotion!</a>
+    <a href="contactus.html"> Contact us!</a>
+    <a href="aboutus.html"> About Us!</a>
+</nav>
+
+<body>
+    <main id="form">
+    <form method="post" action="https://webdevcit.com/displayvalues.php" target="_blank">
+    <p>
+        <label>First & Last Name:</label><input type="text" name="bothname"><br>
+        <label>Date of birth:</label><input type="date" name="birthday"><br>
+        <label>First time adopting a pet?</label><input id="yes" type="radio" name="firsttime" value="yes">
+        <label for="yes">Yes</label>
+        <input id="no" type="radio" name="firsttime" value="no">
+        <label for="no">No</label><br>
+        <label>Which singing monster would you like to adopt?</label>
+        <select name="monster">
+            <option label=" " value="blank"></option>
+            <optgroup label="Monsters">
+                <option value="Mammott">Mammott</option>
+                <option value="Toe Jammer">Toe Jammer</option>
+                <option value="Noggin">Noggin</option>
+                <option value="Potbelly">Potbelly</option>
+            </optgroup>
+        </select><br><br>
+        <label id="comment">Please tell me about yourself and state how you can prvoide a good home for a singing monster.</label><br>
+        <textarea id="userscomment" name="comment"></textarea><br><br>
+
+        <label><strong>Are you interested in any of the following?</strong></label><br>
+
+        <label for="communities">Online Social Communities</label>
+        <input type="checkbox" id="communities" name="communities"><br>
+
+        <label for="challenges">Multiplayer Challenges</label>
+        <input type="checkbox" id="challenges" name="hallenges"><br>
+
+        <label for="create">Creating a new virtual pet</label>
+        <input type="checkbox" id="create" name="create"><br>
+
+        <label for="story">Create a storyline for a virtual pet</label>
+        <input type="checkbox" id="story" name="story"><br><br>
+
+        <label for="upload">Submit a photo of your pet!</label><br>
+        <input type="file" id="upload" name="file">
+    </p>
+    <p>
+            <input type="submit" value="Submit">
+            <input type="reset" value="Cancel">
+        </form>
+        </main>
+</body>
+
+<footer>
+    <a href="https://apps.apple.com/us/app/my-singing-monsters/id521671873"><img src="images/App-store-Button-300x89.png" width="150" height="44" alt="apple store"></a>
+    <a href="https://play.google.com/store/apps/details?id=com.bigbluebubble.singingmonsters.full"><img src="images/Google-Play-Button-300x89.png" width="150" height="44" alt="google store"></a>
+    <a href="https://www.amazon.com/Big-Blue-Bubble-Singing-Monsters/dp/B00A4O6NMG"><img src="images/amazon-appstore-badge-english-black-300x88.png" width="150" height="44" alt="amazon store"></a>
+    <a href="https://store.steampowered.com/app/1419170/My_Singing_Monsters/"><img src="images/Steam-appstore-badge-english-black-300x88.png" width="150" height="44" alt="steam store"></a>
+    <br><small>Copyright &copy; 2023 Arthur Ryskulov</small>
+</footer>
+</html>
